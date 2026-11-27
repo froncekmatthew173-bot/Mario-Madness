@@ -1,0 +1,71 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceLeft",
+			"fps": 12,
+			"name": "eeveefriend idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceRight",
+			"fps": 12,
+			"name": "eeveefriend idle",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "die",
+			"fps": 12,
+			"name": "eeveefriend die",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "sad1",
+			"fps": 12,
+			"name": "eeveefriend one miss",
+			"indices": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1]
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "sad2",
+			"fps": 12,
+			"name": "eeveefriend two miss",
+			"indices": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1]
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "sad3",
+			"fps": 12,
+			"name": "eeveefriend three miss",
+			"indices": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1]
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "sad4",
+			"fps": 12,
+			"name": "eeveefriend four miss",
+			"indices": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/eeveefriend",
+	"position": [0, 390],
+	"healthicon": "eeve-pixel",
+	"flip_x": false,
+	"healthbar_colors": [247, 173, 234],
+	"camera_position": [-280, -100],
+	"sing_duration": 4,
+	"scale": 3.5,
+	"_editor_isPlayer": false
+}
