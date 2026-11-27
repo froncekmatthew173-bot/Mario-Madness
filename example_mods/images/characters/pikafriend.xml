@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="pikafriend.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Pikafriend down0000" x="0" y="138" width="50" height="62" frameX="0" frameY="0" frameWidth="53" frameHeight="60"/>
+	<SubTexture name="Pikafriend down0001" x="106" y="138" width="54" height="52" frameX="0" frameY="-10" frameWidth="53" frameHeight="60"/>
+	<SubTexture name="Pikafriend idle0000" x="50" y="138" width="56" height="54" frameX="2" frameY="-14" frameWidth="52" frameHeight="66"/>
+	<SubTexture name="Pikafriend idle0001" x="168" y="0" width="54" height="62" frameX="2" frameY="-6" frameWidth="52" frameHeight="66"/>
+	<SubTexture name="Pikafriend idle0002" x="52" y="68" width="52" height="68" frameX="0" frameY="0" frameWidth="52" frameHeight="66"/>
+	<SubTexture name="Pikafriend left0000" x="116" y="68" width="48" height="66" frameX="0" frameY="0" frameWidth="50" frameHeight="64"/>
+	<SubTexture name="Pikafriend left0001" x="168" y="62" width="52" height="64" frameX="0" frameY="-2" frameWidth="50" frameHeight="64"/>
+	<SubTexture name="Pikafriend right0000" x="0" y="0" width="60" height="68" frameX="0" frameY="0" frameWidth="58" frameHeight="66"/>
+	<SubTexture name="Pikafriend right0001" x="60" y="0" width="56" height="68" frameX="-2" frameY="0" frameWidth="58" frameHeight="66"/>
+	<SubTexture name="Pikafriend up0000" x="116" y="0" width="52" height="68" frameX="0" frameY="-2" frameWidth="50" frameHeight="68"/>
+	<SubTexture name="Pikafriend up0001" x="0" y="68" width="52" height="70" frameX="0" frameY="0" frameWidth="50" frameHeight="68"/>
+</TextureAtlas>
